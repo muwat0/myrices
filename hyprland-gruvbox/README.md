@@ -10,6 +10,9 @@
  - [catnap](https://github.com/iinsertNameHere/catnap)
  - [btop++](https://github.com/aristocratos/btop)
 
+### Wallpaper
+From [wallhaven](https://wallhaven.cc/w/3lyrvy)
+
 ### Zen Browser Theme
 You can use this theme for any Firefox based browser:
 [GruvboxDarkFirefoxTheme](https://codeberg.org/calvinchd/GruvboxDarkFirefoxTheme)
