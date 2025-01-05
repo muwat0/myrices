@@ -4,6 +4,7 @@
  - [Zen Browser](https://zen-browser.app/)
  - Discord ([Vesktop](https://github.com/Vencord/Vesktop))
  - Spotify ([spicetify](https://spicetify.app/))
+ - [Kitty](https://sw.kovidgoyal.net/kitty/)
  - Vim
  - [fastfetch](https://github.com/fastfetch-cli/fastfetch)
  - [neofetch](https://aur.archlinux.org/packages/neofetch-git)
