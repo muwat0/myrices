@@ -11,6 +11,10 @@
  - [catnap](https://github.com/iinsertNameHere/catnap)
  - [btop++](https://github.com/aristocratos/btop)
 
+### Font
+JetBrainsMono Nerd Font
+You can download from [NerdFonts](https://www.nerdfonts.com/font-downloads)
+
 ### Wallpaper
 From [wallhaven](https://wallhaven.cc/w/3lyrvy)
 
