@@ -45,7 +45,6 @@
         	"format": "<span color='#458588'></span>  Connected",
         	"format-disconnected": "<span color='#458588'></span>  Disconnected",
         	"interval": 60,
-		"on-click":"~/.config/rofi/rofi-wifi-menu.sh"
     	},
 
 	"clock": {
@@ -66,7 +65,6 @@
 
    	"custom/power":{
     		"format":"",
-    		"on-click":"~/.config/rofi/powermenu/type-1/powermenu.sh"
     	},
 
     	"custom/notification":{
