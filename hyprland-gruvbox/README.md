@@ -47,4 +47,4 @@ In the btop options menu, you can choose _gruvbox_material_dark_ theme.
 
 ## Screenshots
 
-![enter image description here](https://git.muwat.fun/murat/myrices/raw/branch/main/hyprland-gruvbox/screenshots/1.png)![enter image description here](https://git.muwat.fun/murat/myrices/raw/branch/main/hyprland-gruvbox/screenshots/2.png)![enter image description here](https://git.muwat.fun/murat/myrices/raw/branch/main/hyprland-gruvbox/screenshots/3.png)
+![screenshot 1](https://git.muwat.org/murat/myrices/raw/branch/main/hyprland-gruvbox/screenshots/1.png)![screenshot 2](https://git.muwat.org/murat/myrices/raw/branch/main/hyprland-gruvbox/screenshots/2.png)![screenshot 3](https://git.muwat.org/murat/myrices/raw/branch/main/hyprland-gruvbox/screenshots/3.png)
